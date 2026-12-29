@@ -7,7 +7,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "top.jman.jmdrop"
+        applicationId = "top.jman.jmdrop.vibelab"
         minSdk = 26
         targetSdk = 35
         versionCode = 2
