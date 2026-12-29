@@ -1,0 +1,37 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local SDK path (never commit)
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Signing material and secrets (never commit)
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+.env
+.env.*
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.log
+
+# OS
+.DS_Store
+._*
+
+# NOTE: app/src/main/jniLibs/arm64-v8a/libjmdropcore.so is a prebuilt binary
+# that MUST stay tracked. Do not add *.so here.
