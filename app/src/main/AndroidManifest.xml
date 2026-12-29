@@ -34,6 +34,6 @@
             <intent-filter android:label="JMDrop"><action android:name="android.intent.action.SEND_MULTIPLE"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="*/*"/></intent-filter>
         </activity>
         <service android:name=".CoreService" android:exported="false" android:foregroundServiceType="connectedDevice"/>
-        <provider android:name=".FilesProvider" android:authorities="top.jman.jmdrop.files" android:exported="false" android:grantUriPermissions="true"/>
+        <provider android:name=".FilesProvider" android:authorities="${applicationId}.files" android:exported="false" android:grantUriPermissions="true"/>
     </application>
 </manifest>
