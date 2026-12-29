@@ -9,7 +9,7 @@ import android.webkit.MimeTypeMap;
 import java.io.*;
 
 public class FilesProvider extends ContentProvider {
-    static final String AUTH = "top.jman.jmdrop.files";
+    static final String AUTH = "top.jman.jmdrop.vibelab.files";
     static Uri uriFor(File f) { return new Uri.Builder().scheme("content").authority(AUTH).path(f.getAbsolutePath()).build(); }
     static String mime(String name) {
         int i = name.lastIndexOf('.');
